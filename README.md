@@ -43,6 +43,7 @@ It’s a personal record of my problem-solving journey and a resource for learni
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/dikshamishra06/Dsa_practice/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/dikshamishra06/Dsa_practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/dikshamishra06/Dsa_practice/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/dikshamishra06/Dsa_practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
@@ -149,6 +150,7 @@ It’s a personal record of my problem-solving journey and a resource for learni
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/dikshamishra06/Dsa_practice/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/dikshamishra06/Dsa_practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/dikshamishra06/Dsa_practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/dikshamishra06/Dsa_practice/tree/master/0055-jump-game) |
@@ -239,7 +241,12 @@ It’s a personal record of my problem-solving journey and a resource for learni
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dikshamishra06/Dsa_practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/dikshamishra06/Dsa_practice/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/dikshamishra06/Dsa_practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/dikshamishra06/Dsa_practice/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/dikshamishra06/Dsa_practice/tree/master/0680-valid-palindrome-ii) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/dikshamishra06/Dsa_practice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
