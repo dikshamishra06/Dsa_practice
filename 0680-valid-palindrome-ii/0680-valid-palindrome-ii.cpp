@@ -1,6 +1,6 @@
 class Solution {
 public:
-bool check(string s, int l, int r){
+bool check(string& s,int l, int r){
     while(l<r){
         if(s[l] != s[r]) return false;
         l++;
@@ -13,7 +13,7 @@ bool check(string s, int l, int r){
         int l = 0;
         int r = n-1;
         while(l<r){
-            if(s[l]!=s[r]) return check(s,l+1,r) || check(s,l,r-1);
+            if(s[l] != s[r]) return check(s,l+1,r) || check(s,l,r-1);
             l++;
             r--;
         }
