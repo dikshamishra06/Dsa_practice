@@ -77,6 +77,7 @@ It’s a personal record of my problem-solving journey and a resource for learni
 | [0141-linked-list-cycle](https://github.com/dikshamishra06/Dsa_practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/dikshamishra06/Dsa_practice/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/dikshamishra06/Dsa_practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/dikshamishra06/Dsa_practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/dikshamishra06/Dsa_practice/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/dikshamishra06/Dsa_practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/dikshamishra06/Dsa_practice/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -173,6 +174,7 @@ It’s a personal record of my problem-solving journey and a resource for learni
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dikshamishra06/Dsa_practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/dikshamishra06/Dsa_practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/dikshamishra06/Dsa_practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0713-subarray-product-less-than-k](https://github.com/dikshamishra06/Dsa_practice/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/dikshamishra06/Dsa_practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/dikshamishra06/Dsa_practice/tree/master/0992-subarrays-with-k-different-integers) |
@@ -244,6 +246,7 @@ It’s a personal record of my problem-solving journey and a resource for learni
 | [0005-longest-palindromic-substring](https://github.com/dikshamishra06/Dsa_practice/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/dikshamishra06/Dsa_practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/dikshamishra06/Dsa_practice/tree/master/0344-reverse-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/dikshamishra06/Dsa_practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/dikshamishra06/Dsa_practice/tree/master/0680-valid-palindrome-ii) |
 ## Manacher
 |  |
